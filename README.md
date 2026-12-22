@@ -14,9 +14,9 @@ Estudiante de 2º de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en Esp
 
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
-| [biblioteca-api](https://github.com/Navarretjr/biblioteca-api) | API REST de gestión de biblioteca con endpoints CRUD | Spring Boot, JPA, PostgreSQL |
-| [biblioteca-xquery-existdb](https://github.com/Navarretjr/biblioteca-xquery-existdb) | Consultas XQuery y operaciones CRUD sobre XML en eXist-db | XML, XQuery, eXist-db |
-| [ED_4.1_MiniInventario](https://github.com/Navarretjr/ED_4.1_MiniInventario) | Aplicación de inventario con Java | Java |
+| [biblioteca-xquery-existdb](https://github.com/Navarretjr/biblioteca-xquery-existdb) | Gestión de una biblioteca XML con consultas de lectura, filtrado, conteo y operaciones CRUD (inserción, actualización, eliminación) sobre eXist-db XML, XQuery, eXist-db, Maven |
+| [Biblioteca-jdbc](https://github.com/Navarretjr/Biblioteca-jdbc) | Acceso a base de datos relacional con JDBC: gestión de libros y autores con DAOs y PreparedStatement | Java, JDBC, PostgreSQL, Maven |
+| [ED_4.1_MiniInventario](https://github.com/Navarretjr/ED_4.1_MiniInventario) | Aplicación de consola para gestión de inventario con operaciones CRUD y estructura MVC | Java |
 
 ### Sobre mí
 
